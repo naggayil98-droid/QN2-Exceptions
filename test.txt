@@ -1,0 +1,3 @@
+Hello from the AquaSmart Water Meter System
+This file demonstrates try-with-resources.
+The file handle will be automatically closed.
